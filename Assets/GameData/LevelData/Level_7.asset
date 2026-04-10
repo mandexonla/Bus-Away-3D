@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf442d105b1a46a5bbca6a9864c4ff9f, type: 3}
+  m_Name: Level_7
+  m_EditorClassIdentifier: 
+  busColorList: 01000000080000000a000000
+  width: 7
+  height: 8
+  legacyGameplay: 0
+  routeStartPointCount: 12
+  routeSeed: 1241
+  routeShape: 1
+  pickupHubPosition: {x: 3.4018595, y: 0.6, z: -3.3152728}
+  waitingAreaPosition: {x: 3.425662, y: 0.6, z: -4.5585427}
+  sourceQueuePosition: {x: 3.4832134, y: 0.6, z: -6.7705975}
+  totalPassengerCount: 150
+  waitingAreaCapacity: 56
+  sourceRowCount: 3
+  minBusLoad: 10
+  maxBusLoad: 24
+  dockCount: 3
+  starThresholds:
+    oneStarSeconds: 238
+    twoStarSeconds: 159
+    threeStarSeconds: 89
+  busAwayDocks:
+  - color: 1
+    dockPoint: {x: -6.685164, y: 0.6, z: 10.195614}
+    entryPoint: {x: -2.970679, y: 0.6, z: 7.315927}
+    dispatchQueue: []
+    busLoadQueue: []
+  - color: 8
+    dockPoint: {x: -8.35743, y: 0.6, z: -0.184154}
+    entryPoint: {x: -3.713541, y: 0.6, z: 0.539927}
+    dispatchQueue: []
+    busLoadQueue: []
+  - color: 10
+    dockPoint: {x: 15.615491, y: 0.6, z: 0.023422}
+    entryPoint: {x: 10.969444, y: 0.6, z: 0.733527}
+    dispatchQueue: []
+    busLoadQueue: []
+  busAwayRoutes:
+  - vehicleColor: 1
+    speed: 4.968838
+    pickupWaypointIndex: 4
+    unloadWaypointIndex: 7
+    points:
+    - {x: 4.071829, y: 0.6, z: 7.219127}
+    - {x: -2.970679, y: 0.6, z: 7.315927}
+    - {x: -3.713541, y: 0.6, z: 0.539927}
+    - {x: -0.958787, y: 0.6, z: -2.654473}
+    - {x: 3.40186, y: 0.6, z: -3.315273}
+    - {x: 6.17946, y: 0.6, z: -3.235273}
+    - {x: 9.753429, y: 0.6, z: -2.848073}
+    - {x: 10.969444, y: 0.6, z: 0.733527}
+    - {x: 10.515675, y: 0.6, z: 6.638327}
+    - {x: 4.568521, y: 0.6, z: 7.315927}

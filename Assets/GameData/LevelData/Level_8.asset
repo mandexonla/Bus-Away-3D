@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf442d105b1a46a5bbca6a9864c4ff9f, type: 3}
+  m_Name: Level_8
+  m_EditorClassIdentifier: 
+  busColorList: 01000000080000000a000000
+  width: 8
+  height: 8
+  legacyGameplay: 0
+  routeStartPointCount: 12
+  routeSeed: 1242
+  routeShape: 1
+  pickupHubPosition: {x: 3.4018595, y: 0.6, z: -3.3152728}
+  waitingAreaPosition: {x: 3.425662, y: 0.6, z: -4.5585427}
+  sourceQueuePosition: {x: 3.4832134, y: 0.6, z: -6.7705975}
+  totalPassengerCount: 155
+  waitingAreaCapacity: 58
+  sourceRowCount: 3
+  minBusLoad: 10
+  maxBusLoad: 24
+  dockCount: 3
+  starThresholds:
+    oneStarSeconds: 236
+    twoStarSeconds: 157
+    threeStarSeconds: 88
+  busAwayDocks:
+  - color: 1
+    dockPoint: {x: -6.593661, y: 0.6, z: 10.372023}
+    entryPoint: {x: -2.897756, y: 0.6, z: 7.468527}
+    dispatchQueue: []
+    busLoadQueue: []
+  - color: 8
+    dockPoint: {x: -8.389805, y: 0.6, z: -0.129714}
+    entryPoint: {x: -3.745941, y: 0.6, z: 0.594527}
+    dispatchQueue: []
+    busLoadQueue: []
+  - color: 10
+    dockPoint: {x: 15.762969, y: 0.6, z: 0.077616}
+    entryPoint: {x: 11.117413, y: 0.6, z: 0.790927}
+    dispatchQueue: []
+    busLoadQueue: []
+  busAwayRoutes:
+  - vehicleColor: 1
+    speed: 4.968838
+    pickupWaypointIndex: 4
+    unloadWaypointIndex: 7
+    points:
+    - {x: 4.228567, y: 0.6, z: 7.370327}
+    - {x: -2.897756, y: 0.6, z: 7.468527}
+    - {x: -3.745941, y: 0.6, z: 0.594527}
+    - {x: -1.003279, y: 0.6, z: -2.646073}
+    - {x: 3.40186, y: 0.6, z: -3.315273}
+    - {x: 6.21306, y: 0.6, z: -3.235273}
+    - {x: 9.835767, y: 0.6, z: -2.842473}
+    - {x: 11.117413, y: 0.6, z: 0.790927}
+    - {x: 10.742106, y: 0.6, z: 6.781127}
+    - {x: 4.732644, y: 0.6, z: 7.468527}

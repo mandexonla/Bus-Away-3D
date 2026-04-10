@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf442d105b1a46a5bbca6a9864c4ff9f, type: 3}
+  m_Name: Level_16
+  m_EditorClassIdentifier: 
+  busColorList: 01000000080000000a00000002000000
+  width: 7
+  height: 8
+  legacyGameplay: 0
+  routeStartPointCount: 12
+  routeSeed: 1250
+  routeShape: 1
+  pickupHubPosition: {x: 3.4018595, y: 0.6, z: -3.3152728}
+  waitingAreaPosition: {x: 3.425662, y: 0.6, z: -4.5585427}
+  sourceQueuePosition: {x: 3.4832134, y: 0.6, z: -6.7705975}
+  totalPassengerCount: 195
+  waitingAreaCapacity: 74
+  sourceRowCount: 4
+  minBusLoad: 14
+  maxBusLoad: 28
+  dockCount: 3
+  starThresholds:
+    oneStarSeconds: 220
+    twoStarSeconds: 143
+    threeStarSeconds: 80
+  busAwayDocks:
+  - color: 1
+    dockPoint: {x: -5.395599, y: 0.6, z: 12.001309}
+    entryPoint: {x: -1.973217, y: 0.6, z: 8.779927}
+    dispatchQueue: []
+    busLoadQueue: []
+  - color: 8
+    dockPoint: {x: -8.45178, y: 0.6, z: 2.616922}
+    entryPoint: {x: -3.757679, y: 0.6, z: 2.852327}
+    dispatchQueue: []
+    busLoadQueue: []
+  - color: 10
+    dockPoint: {x: 15.607802, y: 0.6, z: 4.299697}
+    entryPoint: {x: 10.92709, y: 0.6, z: 3.874327}
+    dispatchQueue: []
+    busLoadQueue: []
+  busAwayRoutes:
+  - vehicleColor: 1
+    speed: 4.968838
+    pickupWaypointIndex: 4
+    unloadWaypointIndex: 7
+    points:
+    - {x: 3.447244, y: 0.6, z: 9.393127}
+    - {x: -1.973217, y: 0.6, z: 8.779927}
+    - {x: -3.757679, y: 0.6, z: 2.852327}
+    - {x: -1.365525, y: 0.6, z: -2.257673}
+    - {x: 3.40186, y: 0.6, z: -3.315273}
+    - {x: 6.627936, y: 0.6, z: -2.973073}
+    - {x: 9.660552, y: 0.6, z: -2.155473}
+    - {x: 10.92709, y: 0.6, z: 3.874327}
+    - {x: 8.22709, y: 0.6, z: 9.188727}
+    - {x: 3.958936, y: 0.6, z: 8.984327}

@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf442d105b1a46a5bbca6a9864c4ff9f, type: 3}
+  m_Name: Level_13
+  m_EditorClassIdentifier: 
+  busColorList: 01000000080000000a00000002000000
+  width: 9
+  height: 8
+  legacyGameplay: 0
+  routeStartPointCount: 12
+  routeSeed: 1247
+  routeShape: 1
+  pickupHubPosition: {x: 3.4018595, y: 0.6, z: -3.3152728}
+  waitingAreaPosition: {x: 3.425662, y: 0.6, z: -4.5585427}
+  sourceQueuePosition: {x: 3.4832134, y: 0.6, z: -6.7705975}
+  totalPassengerCount: 180
+  waitingAreaCapacity: 68
+  sourceRowCount: 4
+  minBusLoad: 12
+  maxBusLoad: 26
+  dockCount: 3
+  starThresholds:
+    oneStarSeconds: 226
+    twoStarSeconds: 148
+    threeStarSeconds: 83
+  busAwayDocks:
+  - color: 1
+    dockPoint: {x: -5.753767, y: 0.6, z: 11.437283}
+    entryPoint: {x: -2.260664, y: 0.6, z: 8.292727}
+    dispatchQueue: []
+    busLoadQueue: []
+  - color: 8
+    dockPoint: {x: -8.440787, y: 0.6, z: 2.375008}
+    entryPoint: {x: -3.746602, y: 0.6, z: 2.608727}
+    dispatchQueue: []
+    busLoadQueue: []
+  - color: 10
+    dockPoint: {x: 15.069798, y: 0.6, z: 4.013466}
+    entryPoint: {x: 10.389029, y: 0.6, z: 3.588727}
+    dispatchQueue: []
+    busLoadQueue: []
+  busAwayRoutes:
+  - vehicleColor: 1
+    speed: 4.968838
+    pickupWaypointIndex: 4
+    unloadWaypointIndex: 7
+    points:
+    - {x: 2.947675, y: 0.6, z: 8.880727}
+    - {x: -2.260664, y: 0.6, z: 8.292727}
+    - {x: -3.746602, y: 0.6, z: 2.608727}
+    - {x: -1.233156, y: 0.6, z: -2.291273}
+    - {x: 3.40186, y: 0.6, z: -3.315273}
+    - {x: 6.512183, y: 0.6, z: -2.977273}
+    - {x: 9.407167, y: 0.6, z: -2.193273}
+    - {x: 10.389029, y: 0.6, z: 3.588727}
+    - {x: 7.570229, y: 0.6, z: 8.684727}
+    - {x: 3.457983, y: 0.6, z: 8.488727}

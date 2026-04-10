@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf442d105b1a46a5bbca6a9864c4ff9f, type: 3}
+  m_Name: Level_27
+  m_EditorClassIdentifier: 
+  busColorList: 01000000080000000a0000000200000005000000
+  width: 8
+  height: 8
+  legacyGameplay: 0
+  routeStartPointCount: 12
+  routeSeed: 1261
+  routeShape: 1
+  pickupHubPosition: {x: 3.4018595, y: 0.6, z: -3.3152728}
+  waitingAreaPosition: {x: 3.425662, y: 0.6, z: -4.5585427}
+  sourceQueuePosition: {x: 3.4832134, y: 0.6, z: -6.7705975}
+  totalPassengerCount: 250
+  waitingAreaCapacity: 96
+  sourceRowCount: 4
+  minBusLoad: 18
+  maxBusLoad: 34
+  dockCount: 4
+  starThresholds:
+    oneStarSeconds: 198
+    twoStarSeconds: 123
+    threeStarSeconds: 69
+  busAwayDocks:
+  - color: 1
+    dockPoint: {x: -7.893297, y: 0.6, z: 12.142618}
+    entryPoint: {x: -4.20211, y: 0.6, z: 9.233127}
+    dispatchQueue: []
+    busLoadQueue: []
+  - color: 8
+    dockPoint: {x: -10.332576, y: 0.6, z: 2.074318}
+    entryPoint: {x: -5.652325, y: 0.6, z: 2.504727}
+    dispatchQueue: []
+    busLoadQueue: []
+  - color: 10
+    dockPoint: {x: 16.477308, y: 0.6, z: 6.322667}
+    entryPoint: {x: 11.894075, y: 0.6, z: 5.281527}
+    dispatchQueue: []
+    busLoadQueue: []
+  - color: 2
+    dockPoint: {x: 10.969556, y: 0.6, z: 11.744059}
+    entryPoint: {x: 7.80186, y: 0.6, z: 8.271927}
+    dispatchQueue: []
+    busLoadQueue: []
+  busAwayRoutes:
+  - vehicleColor: 1
+    speed: 4.968838
+    pickupWaypointIndex: 4
+    unloadWaypointIndex: 7
+    points:
+    - {x: 2.610336, y: 0.6, z: 8.592327}
+    - {x: -4.20211, y: 0.6, z: 9.233127}
+    - {x: -5.652325, y: 0.6, z: 2.504727}
+    - {x: -1.786894, y: 0.6, z: -2.087673}
+    - {x: 3.40186, y: 0.6, z: -3.315273}
+    - {x: 6.432498, y: 0.6, z: -2.675073}
+    - {x: 9.04626, y: 0.6, z: -0.058473}
+    - {x: 11.894075, y: 0.6, z: 5.281527}
+    - {x: 7.80186, y: 0.6, z: 8.271927}
+    - {x: 3.360813, y: 0.6, z: 7.524327}
